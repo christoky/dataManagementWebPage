@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Basic Statistics Calculator</title>		
+		<link rel="stylesheet" href="css/styles.css">
+		<!-- !!! DO NOT MODIFY THE STYLES BELOW !!! -->
+		<style>
+			td.center {
+				text-align: center;
+			}
+			td.left {
+				text-align: left;
+			}
+			span.arrow {
+				cursor: pointer;
+			}
+			tr:nth-child(even) {
+				background-color: #f2f2f2;
+			}
+			
+			input.file {
+				-moz-opacity:0;
+				filter:alpha(opacity = 0);
+				opacity: 0;
+			}
+						
+		</style>
+		<!-- !!! DO NOT MODIFY THE STYLES ABOVE !!! -->
+	</head>
+	<body style="max-width: 950px; margin: auto;" class="bodyDataManagement">
+		<h2>Data Management</h2>
+		<fieldset style="border-color: red;">
+			<legend style="color: red;">Statistics</legend>
+			<div class="row">
+				<div class="field">
+					<button id="fileButton">Open Data File</button>
+				</div>
+		
+				<div class="field">
+					<label for="max">Max</label>
+					<input type="text" id="max" name="max" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="min">Min</label>
+					<input type="text" id="min" name="min" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="sum">Sum</label>
+					<input type="text" id="sum" name="sum" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="mean">Mean</label>
+					<input type="text" id="mean" name="mean" readonly>
+				</div>
+			</div>
+		
+			<div class="row">
+				<div class="field">
+					<button id="statisticsButton" disabled>Display Statistics</button>
+				</div>
+		
+				<div class="field">
+					<label for="median">Median</label>
+					<input type="text" id="median" name="median" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="mode">Mode</label>
+					<input type="text" id="mode" name="mode" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="variance">Variance</label>
+					<input type="text" id="variance" name="variance" readonly>
+				</div>
+		
+				<div class="field">
+					<label for="stdDev">Std Dev</label>
+					<input type="text" id="stdDev" name="stdDev" readonly>
+				</div>
+			</div>
+
+		</fieldset>
+		<fieldset class="search" style="border-color: green; margin-top: 10px;">
+			<legend style="color: green;">Search</legend>
+			<div class="divSearch">
+				<div class="divField">
+					<label for="searchType">Select Type</label>
+					<select id="searchType" name="searchType" disabled>
+						<option>Select Type</option>
+						<option>U#</option>
+						<option>First Name</option>
+						<option>Last Name</option>
+						<option>State</option>
+						<option>Major</option>
+						<option>Test Score</option>
+						<option>Test Date</option>
+					</select>
+				</div>
+				<div class="divField">
+					<label for="searchCondition">Search Condition</label>
+					<select id="searchCondition" name="searchCondition" disabled>
+						<option>Select Condition </option>
+						<option>Exact Match</option>
+						<option>Contains</option>
+						<option>Equal To</option>
+						<option>Less Than</option>
+						<option>Greater Than</option>
+					</select>
+				</div>
+
+				<div class="divField">
+					<label for="searchString">Search String</label>
+					<input id="searchString" name="searchString" disabled>
+				</div>
+				
+				<div class="divField">
+					<button id="searchButton" disabled>Search Records</button>
+				</div>
+			</div>
+		</fieldset>
+		<!-- !!! DO NOT MODIFY THE CODE BELOW !!! -->
+		<fieldset style="border-color: blue; margin-top: 10px;">
+			<legend style="color: blue;">Student Records</legend>
+			<table id="dataTable">
+				<tr>
+					<th style="width: 125px;">U# <span class="arrow" id="ArrowDown0" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp0" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">First Name <span class="arrow" id="ArrowDown1" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp1" title="Sort Descending">&#8593;</th>
+					<th style="width: 150px;">Last Name <span class="arrow" id="ArrowDown2" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp2" title="Sort Descending">&#8593;</th>
+					<th style="width: 110px;">State <span class="arrow" id="ArrowDown3" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp3" title="Sort Descending">&#8593;</th>
+					<th style="width: 175px;">Major <span class="arrow" id="ArrowDown4" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp4" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">Test Score <span class="arrow" id="ArrowDown5" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp5" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">Test Date <span class="arrow" id="ArrowDown6" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp6" title="Sort Descending">&#8593;</th>
+				</tr>
+			</table>
+			<input type="file" class="file" id="inputFile" />
+		</fieldset>
+
+		<div class="dataPortfolio">
+			<a href="#">My ePortfolio</a>
+		</div>
+
+		<script src="script/script.js" defer></script>
+	</body>
+</html>

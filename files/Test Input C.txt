@@ -1,0 +1,20 @@
+U05120582,Kim,Wigginton,Massachusetts,Computer Science,57,2024-08-13
+U06802072,Claudetta,Bucknall,New Mexico,Computer Science,85,2024-08-01
+U02880023,Danielle,Ritchard,Wisconsin,Information Systems,21,2024-08-14
+U05809086,Devon,Greenier,Pennsylvania,Computer Science,22,2024-08-25
+U05374504,Doris,Christol,Oklahoma,Information Systems,92,2024-08-11
+U08578884,Tito,Bendare,Texas,Information Systems,81,2024-08-28
+U07721955,Zelma,Hill,Virginia,Computer Science,96,2024-08-12
+U03296345,Francine,Illwell,North Carolina,Data Science,83,2024-08-13
+U09632087,Flynn,Southerill,Vermont,Information Technology,24,2024-08-21
+U01750821,Ira,Halligan,Nevada,Data Science,91,2024-08-05
+U05173718,Rodolphe,Beaves,Montana,Data Science,92,2024-08-23
+U09062375,Isis,Jerche,Arizona,Computer Science,22,2024-08-21
+U01590325,Tabbitha,Greenier,Georgia,Data Science,80,2024-08-02
+U03641402,Tonya,Bucknall,Hawaii,Information Science,53,2024-08-17
+U06986747,Reta,Edghinn,Louisiana,Data Science,89,2024-08-03
+U07860917,Lauren,Stockle,Missouri,Information Technology,53,2024-08-15
+U08669642,Georgia,Dovidaitis,Washington,Computer Science,100,2024-08-07
+U03591194,Kristen,Mozzetti,North Dakota,Information Technology,64,2024-08-17
+U02632454,Benny,Bodley,Vermont,Information Technology,82,2024-08-24
+U02948762,Robbyn,Greenier,West Virginia,Information Science,31,2024-08-06

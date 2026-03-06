@@ -1,0 +1,20 @@
+U06550474,Edouard,Nortcliffe,Connecticut,Computer Science,86,2024-08-14
+U06537280,Carol,Hamlen,Georgia,Computer Science,18,2024-08-21
+U06324768,Tally,Budge,California,Information Systems,28,2024-08-16
+U04105019,Celestia,Bulger,Texas,Data Science,45,2024-08-28
+U03599372,Estrella,Tonsley,Nebraska,Data Science,52,2024-08-16
+U05608782,Darrelle,Rushman,Arkansas,Computer Science,37,2024-08-04
+U01417712,Christie,Wiggett,Missouri,Computer Science,45,2024-08-11
+U02612401,Renata,Goodbanne,California,Information Systems,32,2024-08-22
+U09496048,Fredric,Kinsey,West Virginia,Information Systems,96,2024-08-18
+U01779519,Jake,Orrum,South Carolina,Information Science,36,2024-08-05
+U09006732,Erika,Rushman,Wisconsin,Information Technology,73,2024-08-29
+U06138302,Gertrude,Rapelli,Texas,Data Science,72,2024-08-08
+U09979593,Jessy,Hamlen,Alaska,Information Science,66,2024-08-12
+U02852482,Darcie,Claxton,South Carolina,Computer Science,72,2024-08-14
+U06234848,Derrek,Cuss,Arizona,Computer Science,15,2024-08-06
+U06226707,Jesse,Lyburn,Colorado,Information Technology,99,2024-08-23
+U08768779,Davey,Jockle,New Mexico,Information Technology,45,2024-08-01
+U09418400,Gerry,Sinott,Delaware,Information Technology,51,2024-08-26
+U03816746,Brad,Jirka,New York,Data Science,72,2024-08-11
+U09584839,Mellisa,Hamlen,Rhode Island,Information Systems,53,2024-08-03

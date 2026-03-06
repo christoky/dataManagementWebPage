@@ -1,0 +1,20 @@
+U01685766,Louise,Clarkson,Oregon,Information Systems,21,2024-08-19
+U08590874,Hashim,Westgarth,Virginia,Information Science,91,2024-08-07
+U08233025,April,Jaggar,Kentucky,Information Science,23,2024-08-20
+U05919603,Thomas,Torres,New York,Computer Science,21,2024-08-22
+U08195276,Emmanuel,Whenham,North Carolina,Information Technology,56,2024-08-07
+U09008794,Jaime,Baake,Georgia,Information Technology,17,2024-08-18
+U07454626,Luciano,Etheredge,Alaska,Computer Science,14,2024-08-13
+U03400440,Ashley,Davsley,Illinois,Data Science,63,2024-08-07
+U05891429,Cathryn,Linford,Maine,Data Science,24,2024-08-07
+U08642673,Martha,Clarkson,Maryland,Computer Science,11,2024-08-24
+U05956537,Laurence,Heintsch,Arkansas,Information Systems,84,2024-08-25
+U06729007,Jo-ann,Thresher,West Virginia,Data Science,26,2024-08-26
+U07286060,Lorain,Torres,Alaska,Information Technology,57,2024-08-24
+U07125366,Connie,Bollini,Rhode Island,Information Science,37,2024-08-22
+U05957704,Eddy,McQuaid,Delaware,Information Technology,54,2024-08-25
+U06777244,Francesco,Jiricka,Delaware,Data Science,50,2024-08-21
+U03288723,Jayne,Blitz,Nebraska,Computer Science,90,2024-08-05
+U07423330,Elvis,Clarkson,New York,Information Technology,77,2024-08-18
+U04986162,Romona,Munning,Maryland,Data Science,70,2024-08-23
+U03288373,Hadleigh,Agronski,Rhode Island,Information Technology,12,2024-08-11

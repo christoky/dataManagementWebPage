@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<script src="script.js" defer></script>
+		<link rel="stylesheet" href="../css/mySite.css">
+		<!-- !!! DO NOT MODIFY THE STYLES BELOW !!! -->
+		<style>
+			td.center {
+				text-align: center;
+			}
+			td.left {
+				text-align: left;
+			}
+			span.arrow {
+				cursor: pointer;
+			}
+			tr:nth-child(even) {
+				background-color: #f2f2f2;
+			}
+			
+			input.file {
+				-moz-opacity:0;
+				filter:alpha(opacity = 0);
+				opacity: 0;
+			}
+		</style>
+		<!-- !!! DO NOT MODIFY THE STYLES ABOVE !!! -->
+		 <!-- https://www.mathsisfun.com/data/standard-deviation.html == link containing Maths
+			Link of States: https://capitalizemytitle.com/50-us-states-in-alphabetical-order/
+			Random user Generators: https://randomuser.me/
+			How to write Personel Bio: https://www.wikihow.com/Write-a-Personal-Bio
+			Forecast : https://openweathermap.org/forecast5	
+		 -->
+	</head>
+	<body style="max-width: 950px; margin: auto;">
+		<fieldset style="border-color: red;">
+			<legend style="color: red;">Statistics</legend>
+			<button id="fileButton">Open Data File</button>
+			<button id="statisticsButton" disabled>Display Statistics</button>
+		</fieldset>
+		<fieldset class="search" style="border-color: green; margin-top: 10px;">
+			<legend style="color: green;">Search</legend>
+			<button id="searchButton" disabled>Search Records</button>
+		</fieldset>
+		<!-- !!! DO NOT MODIFY THE CODE BELOW !!! -->
+		<fieldset style="border-color: blue; margin-top: 10px;">
+			<legend style="color: blue;">Student Records</legend>
+			<table id="dataTable">
+				<tr>
+					<th style="width: 125px;">U# <span class="arrow" id="ArrowDown0" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp0" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">First Name <span class="arrow" id="ArrowDown1" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp1" title="Sort Descending">&#8593;</th>
+					<th style="width: 150px;">Last Name <span class="arrow" id="ArrowDown2" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp2" title="Sort Descending">&#8593;</th>
+					<th style="width: 110px;">State <span class="arrow" id="ArrowDown3" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp3" title="Sort Descending">&#8593;</th>
+					<th style="width: 175px;">Major <span class="arrow" id="ArrowDown4" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp4" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">Test Score <span class="arrow" id="ArrowDown5" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp5" title="Sort Descending">&#8593;</th>
+					<th style="width: 125px;">Test Date <span class="arrow" id="ArrowDown6" title="Sort Ascending">&#8595;</span> <span class="arrow" id="ArrowUp6" title="Sort Descending">&#8593;</th>
+				</tr>
+			</table>
+			<input type="file" class="file" id="inputFile" />
+		</fieldset>
+	</body>
+</html>
